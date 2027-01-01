@@ -1,0 +1,72 @@
+[
+  {
+    "company": "示例公司 A",
+    "title": "软件工程师",
+    "city": "北京",
+    "salaryText": "20-35K/月",
+    "salaryMinK": 20,
+    "salaryMaxK": 35,
+    "experience": "3-5年",
+    "education": "本科",
+    "platform": "BOSS直聘",
+    "url": "https://www.zhipin.com/job_detail/example-a",
+    "tags": ["Java", "Spring Boot", "MySQL", "Redis"],
+    "matchPoints": ["Java 后端经验对口", "薪资区间覆盖目标"],
+    "gapPoints": ["待确认：分布式系统经验"],
+    "outsourcingNote": null,
+    "publishedDate": "2025-01-15",
+    "sources": [
+      {
+        "channelType": "platform",
+        "channelName": "BOSS直聘",
+        "url": "https://www.zhipin.com/job_detail/example-a",
+        "salaryText": "20-35K/月",
+        "salaryMinK": 20,
+        "salaryMaxK": 35
+      }
+    ]
+  },
+  {
+    "company": "示例公司 B",
+    "title": "产品经理",
+    "city": "北京",
+    "salaryText": "25-40K/月",
+    "salaryMinK": 25,
+    "salaryMaxK": 40,
+    "experience": "3年以上",
+    "education": "本科",
+    "platform": "猎聘",
+    "url": "https://www.liepin.com/job/example-b",
+    "tags": ["产品规划", "需求分析", "数据分析", "用户研究"],
+    "matchPoints": ["产品规划与需求分析经验对口"],
+    "gapPoints": ["待确认：toB 产品经验", "待确认：数据驱动决策能力"],
+    "outsourcingNote": null,
+    "publishedDate": null,
+    "sources": []
+  },
+  {
+    "company": "示例公司 C",
+    "title": "数据分析师",
+    "city": "深圳",
+    "salaryText": "未披露",
+    "salaryMinK": null,
+    "salaryMaxK": null,
+    "experience": "2-4年",
+    "education": "统招本科",
+    "platform": "拉勾网",
+    "url": "https://www.lagou.com/jobs/example-c",
+    "tags": ["SQL", "Python", "数据分析", "数据可视化"],
+    "matchPoints": ["SQL 与 Python 数据分析技能直接对应"],
+    "gapPoints": ["待确认：BI 工具使用经验", "薪资未披露，沟通时确认区间"],
+    "outsourcingNote": null,
+    "publishedDate": "2025-01-10",
+    "sources": [
+      {
+        "channelType": "platform",
+        "channelName": "拉勾网",
+        "url": "https://www.lagou.com/jobs/example-c",
+        "salaryText": null
+      }
+    ]
+  }
+]
